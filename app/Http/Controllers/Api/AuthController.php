@@ -16,6 +16,7 @@ class AuthController extends Controller
             'name'     => 'required|string|max:100',
             'email'    => 'required|email|unique:users,email',
             'password' => 'required|min:6|confirmed', // butuh password_confirmation
+            'role'     => 'user' // default
         ]);
 
         $user = User::create([
